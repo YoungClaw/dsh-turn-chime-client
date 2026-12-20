@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Turn chime (client)",
+    "description": "Plays a short chime in the app window when an assistant turn finishes. Renderer-side Web Audio, no asset file or network needed."
+  }
+}
